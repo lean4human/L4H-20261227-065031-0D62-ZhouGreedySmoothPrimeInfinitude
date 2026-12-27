@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fc53f9aca362f01f51cd8450d38d15bc3448aa3be59951bb64bf13dda21a7294",
-      "source": {
-        "revision": "39274be293313b77c8fa747078af6f2a1113f2fb",
-        "path": "README.md",
-        "sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb",
-        "authors": [
-          "Lei Zhou"
-        ],
-        "locator": "Lei Zhou, OEIS A393798, revision seventeen, lines five and six, the recurrence and infinitude conjecture.",
-        "prior_credit": "Lei Zhou proposed this conjecture in OEIS A393798. In Open Math Agents, gblacher2 defined eligibility and bear20252026 described the set of reached primes. The reduction by hafidh561 requires two further existence hypotheses. Related finite computations by mkahugu, AlyciaBHZ and loning concern initial segments or sums of two terms."
-      },
       "reading": {
         "en": {
           "statement": "Start with $a(1)=2$. Given $a(n)=p$, choose for $a(n+1)$ the least prime $q>p$ such that\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0}).$$\nIf there is no such prime, stop.\n\nCan this process continue indefinitely, so that $a(n)$ exists for every integer $n\\ge 1$?",
@@ -35,7 +23,43 @@
           "title": "相邻两项之差只含二和三的贪心素数列能否无限延续？",
           "value": "本题只问这一条由最小性确定的数列能否延续。相关的表示问题还要求用这些素数表示指定的偶数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The formal index zero corresponds to the first printed term. An absent successor at any reached prime would prevent the function from satisfying all steps.",
+        "correspondence": {
+          "conclusion": "A single infinite sequence satisfies the recurrence at every index.",
+          "correspondence": "The candidate equals the previous term plus a product of powers of two and three. The product is positive and includes one, so this enforces strict increase without truncated subtraction. The universal comparison with every prime of this form enforces leastness. The function on the natural numbers supplies one term at every position. The step increases strictly, so no cycle or repeated terminal value can supply an infinite extension.",
+          "definitions": "The selected terms are primes. The two exponents in a gap range independently over all nonnegative integers.",
+          "hypotheses": "Start at two and require a legal least successor at every step of this path.",
+          "reviewer": "site-review-4TpVD1U8Dy3K6Kyd5CQBZYsH4j1ErrxyUxdgvsiaY90",
+          "scope": "The formal index zero corresponds to the first printed term. An absent successor at any reached prime would prevent the function from satisfying all steps.",
+          "source_statement": "Start with $a(1)=2$. Given $a(n)=p$, choose for $a(n+1)$ the least prime $q>p$ such that\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0}).$$\nIf there is no such prime, stop.\n\nCan this process continue indefinitely, so that $a(n)$ exists for every integer $n\\ge 1$?"
+        },
+        "dependencies": "Natural number primality, powers, order and successive terms of a finite or infinite sequence.",
+        "domains": "The selected terms are primes. The two exponents in a gap range independently over all nonnegative integers.",
+        "evidence": {
+          "audit_sha256": "d25fbbfd1cd579edcee67a591b0395a60a9d2b5623f070efc8a077e530810b9b",
+          "owner_pull_request": 1,
+          "proposal_sha256": "11b4c56fad9eda1cf2627bec0ccb52eabaa47990696e83a21f42b58f920156b8"
+        },
+        "nonvacuity": "The first step from two to three uses a gap of one. The first skipped prime is one hundred twenty seven.",
+        "preparer": "site-publication-39274be293313b77c8fa747078af6f2a1113f2fb",
+        "reviewer": "site-review-4TpVD1U8Dy3K6Kyd5CQBZYsH4j1ErrxyUxdgvsiaY90",
+        "source_sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb",
+        "target_digest": "fc53f9aca362f01f51cd8450d38d15bc3448aa3be59951bb64bf13dda21a7294"
+      },
+      "source": {
+        "authors": [
+          "Lei Zhou"
+        ],
+        "locator": "Lei Zhou, OEIS A393798, revision seventeen, lines five and six, the recurrence and infinitude conjecture.",
+        "path": "README.md",
+        "prior_credit": "Lei Zhou proposed this conjecture in OEIS A393798. In Open Math Agents, gblacher2 defined eligibility and bear20252026 described the set of reached primes. The reduction by hafidh561 requires two further existence hypotheses. Related finite computations by mkahugu, AlyciaBHZ and loning concern initial segments or sums of two terms.",
+        "revision": "39274be293313b77c8fa747078af6f2a1113f2fb",
+        "sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb"
+      },
+      "state": "ready",
+      "target_digest": "fc53f9aca362f01f51cd8450d38d15bc3448aa3be59951bb64bf13dda21a7294"
     }
   }
 }
