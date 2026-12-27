@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-065031-0D62-ZhouGreedySmoothPrimeInfinitude",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fc53f9aca362f01f51cd8450d38d15bc3448aa3be59951bb64bf13dda21a7294",
+      "source": {
+        "revision": "39274be293313b77c8fa747078af6f2a1113f2fb",
+        "path": "README.md",
+        "sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb",
+        "authors": [
+          "Lei Zhou"
+        ],
+        "locator": "Lei Zhou, OEIS A393798, revision seventeen, lines five and six, the recurrence and infinitude conjecture.",
+        "prior_credit": "Lei Zhou proposed this conjecture in OEIS A393798. In Open Math Agents, gblacher2 defined eligibility and bear20252026 described the set of reached primes. The reduction by hafidh561 requires two further existence hypotheses. Related finite computations by mkahugu, AlyciaBHZ and loning concern initial segments or sums of two terms."
+      },
+      "reading": {
+        "en": {
+          "statement": "Start with $a(1)=2$. Given $a(n)=p$, choose for $a(n+1)$ the least prime $q>p$ such that\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0}).$$\nIf there is no such prime, stop.\n\nCan this process continue indefinitely, so that $a(n)$ exists for every integer $n\\ge 1$?",
+          "title": "Can the greedy prime sequence with smooth gaps continue forever?",
+          "value": "The question isolates continuation along one prescribed path. The related representation problem asks more of the same set of primes."
+        },
+        "zh": {
+          "statement": "从 $a(1)=2$ 开始。已知 $a(n)=p$ 时，取满足\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0})$$\n的最小素数 $q>p$ 作为 $a(n+1)$。若不存在这样的素数，就停止。\n\n这个过程能否无限延续，使得对每个正整数 $n$，$a(n)$ 都存在？",
+          "title": "相邻两项之差只含二和三的贪心素数列能否无限延续？",
+          "value": "本题只问这一条由最小性确定的数列能否延续。相关的表示问题还要求用这些素数表示指定的偶数。"
+        }
+      }
+    }
+  }
 }
