@@ -1,0 +1,111 @@
+{
+  "clauses": [
+    {
+      "excerpt": "least prime p",
+      "id": "prime",
+      "lean_fragment": "Nat.Prime q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n)-a(n-1)",
+      "id": "gap",
+      "lean_fragment": "q = p + 2 ^ i * 3 ^ j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3-smooth number",
+      "id": "smooth",
+      "lean_fragment": "∃ i j : Nat, q = p + 2 ^ i * 3 ^ j",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "least prime",
+      "id": "least",
+      "lean_fragment": "∀ r : Nat, Nat.Prime r → (∃ i j : Nat, r = p + 2 ^ i * 3 ^ j) → q ≤ r",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(1) = 2",
+      "id": "start",
+      "lean_fragment": "a 0 = 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "This sequence is infinite",
+      "id": "infinite",
+      "lean_fragment": "∃ a : Nat → Nat",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "This sequence is infinite",
+      "id": "every",
+      "lean_fragment": "∀ n : Nat, zhouSmoothNext (a n) (a (n + 1))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-39274be293313b77c8fa747078af6f2a1113f2fb",
+  "reading": {
+    "en": {
+      "contribution": "The question isolates continuation along one prescribed path. The related representation problem asks more of the same set of primes.",
+      "credit": "Lei Zhou proposed this conjecture in OEIS A393798. In Open Math Agents, gblacher2 defined eligibility and bear20252026 described the set of reached primes. The reduction by hafidh561 requires two further existence hypotheses. Related finite computations by mkahugu, AlyciaBHZ and loning concern initial segments or sums of two terms.",
+      "motivation": "Taking the first available prime fixes the next starting point. Can that choice ever leave no legal next step?",
+      "statement": "Start with $a(1)=2$. Given $a(n)=p$, choose for $a(n+1)$ the least prime $q>p$ such that\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0}).$$\nIf there is no such prime, stop.\n\nCan this process continue indefinitely, so that $a(n)$ exists for every integer $n\\ge 1$?",
+      "title": "Can the greedy prime sequence with smooth gaps continue forever?"
+    },
+    "zh": {
+      "contribution": "本题只问这一条由最小性确定的数列能否延续。相关的表示问题还要求用这些素数表示指定的偶数。",
+      "credit": "Lei Zhou 在 OEIS A393798 中提出这个猜想。在 Open Math Agents 中，gblacher2 定义了合格的后继，bear20252026 刻画了按规则能到达的素数集。hafidh561 的归约仍依赖两个存在性假设。mkahugu、AlyciaBHZ 和 loning 的相关有限计算涉及数列的初始段或两项之和。",
+      "motivation": "每次都选最先遇到的合格素数，就确定了下一步的起点。这样的选择会不会让数列在某一项停下？",
+      "statement": "从 $a(1)=2$ 开始。已知 $a(n)=p$ 时，取满足\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0})$$\n的最小素数 $q>p$ 作为 $a(n+1)$。若不存在这样的素数，就停止。\n\n这个过程能否无限延续，使得对每个正整数 $n$，$a(n)$ 都存在？",
+      "title": "相邻两项之差只含二和三的贪心素数列能否无限延续？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-065031-0D62-ZhouGreedySmoothPrimeInfinitude",
+  "review_scope": {
+    "boundary_cases": "The formal index zero corresponds to the first printed term. An absent successor at any reached prime would prevent the function from satisfying all steps.",
+    "correspondence": {
+      "conclusion": "A single infinite sequence satisfies the recurrence at every index.",
+      "correspondence": "The candidate equals the previous term plus a product of powers of two and three. The product is positive and includes one, so this enforces strict increase without truncated subtraction. The universal comparison with every prime of this form enforces leastness. The function on the natural numbers supplies one term at every position. The step increases strictly, so no cycle or repeated terminal value can supply an infinite extension.",
+      "definitions": "The selected terms are primes. The two exponents in a gap range independently over all nonnegative integers.",
+      "hypotheses": "Start at two and require a legal least successor at every step of this path.",
+      "reviewer": "site-review-4TpVD1U8Dy3K6Kyd5CQBZYsH4j1ErrxyUxdgvsiaY90",
+      "scope": "The formal index zero corresponds to the first printed term. An absent successor at any reached prime would prevent the function from satisfying all steps.",
+      "source_statement": "Start with $a(1)=2$. Given $a(n)=p$, choose for $a(n+1)$ the least prime $q>p$ such that\n$$q-p=2^i3^j\\qquad(i,j\\in\\mathbb Z_{\\ge 0}).$$\nIf there is no such prime, stop.\n\nCan this process continue indefinitely, so that $a(n)$ exists for every integer $n\\ge 1$?"
+    },
+    "dependencies": "Natural number primality, powers, order and successive terms of a finite or infinite sequence.",
+    "domains": "The selected terms are primes. The two exponents in a gap range independently over all nonnegative integers.",
+    "nonvacuity": "The first step from two to three uses a gap of one. The first skipped prime is one hundred twenty seven.",
+    "preparer": "site-publication-39274be293313b77c8fa747078af6f2a1113f2fb",
+    "reviewer": "site-review-4TpVD1U8Dy3K6Kyd5CQBZYsH4j1ErrxyUxdgvsiaY90",
+    "source_sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb",
+    "target_digest": "fc53f9aca362f01f51cd8450d38d15bc3448aa3be59951bb64bf13dda21a7294"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lei Zhou"
+    ],
+    "locator": "Lei Zhou, OEIS A393798, revision seventeen, lines five and six, the recurrence and infinitude conjecture.",
+    "path": "README.md",
+    "prior_credit": "Lei Zhou proposed this conjecture in OEIS A393798. In Open Math Agents, gblacher2 defined eligibility and bear20252026 described the set of reached primes. The reduction by hafidh561 requires two further existence hypotheses. Related finite computations by mkahugu, AlyciaBHZ and loning concern initial segments or sums of two terms.",
+    "revision": "39274be293313b77c8fa747078af6f2a1113f2fb",
+    "sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb"
+  },
+  "source_digest": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb",
+  "sources": {
+    "README.md": {
+      "sha256": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\n\ndef zhouSmoothNext (p q : Nat) : Prop :=\n  Nat.Prime q ∧ (∃ i j : Nat, q = p + 2 ^ i * 3 ^ j) ∧\n    ∀ r : Nat, Nat.Prime r → (∃ i j : Nat, r = p + 2 ^ i * 3 ^ j) → q ≤ r\n\ndef wishpool_target_prop : Prop :=\n  ∃ a : Nat → Nat, a 0 = 2 ∧ ∀ n : Nat, zhouSmoothNext (a n) (a (n + 1))\n",
+    "state": "preparing",
+    "target_digest": "fc53f9aca362f01f51cd8450d38d15bc3448aa3be59951bb64bf13dda21a7294"
+  },
+  "target_id": "proposition"
+}

@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "clause": "prime",
+      "conclusion": "The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "hypotheses": "No upper bound on values or indices is imposed. The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "quantifiers": "The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. The chosen term is a prime natural number. Composite endpoints are excluded even at a positive smooth distance.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "clause": "gap",
+      "conclusion": "The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "hypotheses": "No upper bound on values or indices is imposed. The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "quantifiers": "The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. The equation uses the immediately preceding selected term and forces the next term to exceed it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "clause": "smooth",
+      "conclusion": "Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "hypotheses": "No upper bound on values or indices is imposed. Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "quantifiers": "Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. Both exponents range independently over all natural numbers, including zero, so the gap is positive and includes one.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "clause": "least",
+      "conclusion": "Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "hypotheses": "No upper bound on values or indices is imposed. Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "quantifiers": "Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. Every prime at a qualifying distance competes in the minimum, even when earlier primes have been skipped.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "clause": "start",
+      "conclusion": "Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "hypotheses": "No upper bound on values or indices is imposed. Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "quantifiers": "Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. Index 0 in Lean corresponds to index 1 in OEIS. Both start at 2.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. The function is defined at every natural index.",
+      "clause": "infinite",
+      "conclusion": "The function is defined at every natural index.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. The function is defined at every natural index.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. The function is defined at every natural index.",
+      "hypotheses": "No upper bound on values or indices is imposed. The function is defined at every natural index.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. The function is defined at every natural index.",
+      "quantifiers": "The function is defined at every natural index.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. The function is defined at every natural index.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Gap one is allowed, and the starting index is shifted by one. Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "clause": "every",
+      "conclusion": "Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "definitions": "I checked the exact frozen successor predicate and its least-element formulation. Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "dependencies": "I compared the frozen predicate to the pinned eligibleSuccessor and InGrimm declarations. Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "hypotheses": "No upper bound on values or indices is imposed. Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "nonvacuity": "Lean checked the exact least steps from 2 to 3 and from 113 to 131. Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "quantifiers": "Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "scope_and_credit": "I checked Zhou's fixed original entry and dated revision history. Every index has a least eligible successor. The strictly increasing values make this an infinite set of reached primes.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "11b4c56fad9eda1cf2627bec0ccb52eabaa47990696e83a21f42b58f920156b8",
+  "repository": "lean4human/L4H-20261227-065031-0D62-ZhouGreedySmoothPrimeInfinitude",
+  "reviewer_operation": "site-review-4TpVD1U8Dy3K6Kyd5CQBZYsH4j1ErrxyUxdgvsiaY90",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked each clause against the pinned entry, both publication languages and the exact frozen Lean and manuscript. Lean checks equivalence with the existing IsLeast formulation and with existence of a successor at every inductively reached prime. The finite data and credit to the related results are correctly scoped.",
+  "source_digest": "612c65e07aa28af6766981f3e5abd199a2d000f45e51418c4954eeb42c469feb",
+  "target_id": "proposition"
+}
